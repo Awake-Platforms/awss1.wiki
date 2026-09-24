@@ -19,6 +19,7 @@
 | Page | Description |
 |---|---|
 | [Installation & Setup](Installation-and-Setup) | How to install via Winget, standalone setup, and configure VS Code. |
+| [Serious Tasks & Automation](Serious-Tasks-and-Automation) | How to use Awake Simple S1 for serious and automated tasks. |
 | [Core Syntax & Console](Core-Syntax-and-Console) | Comments, white/red/yellow/green logging, delays, and process exits. |
 | [Variables, Math & RNG](Variables-Math-and-RNG) | PEMDAS math, parenthetical formulas, variable mutation, and dice rolls. |
 | [Control Flow & Loops](Control-Flow-and-Loops) | `statement(start)` blocks, conditionals, and `repeat` loops. |
