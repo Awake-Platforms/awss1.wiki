@@ -18,13 +18,13 @@
 
 | Page | Description |
 |---|---|
-| **[Installation & Setup](Installation-and-Setup)** | How to install via Winget, standalone setup, and configure VS Code. |
-| **[Core Syntax & Console](Core-Syntax-and-Console)** | Comments, white/red/yellow/green logging, delays, and process exits. |
-| **[Variables, Math & RNG](Variables-Math-and-RNG)** | PEMDAS math, parenthetical formulas, variable mutation, and dice rolls. |
-| **[Control Flow & Loops](Control-Flow-and-Loops)** | `statement(start)` blocks, conditionals, and `repeat` loops. |
-| **[Process & System Controls](Process-and-System-Controls)** | Process checking, termination, silent background jobs, and CMD windows. |
-| **[8-Bit Audio Engine](Audio-Engine)** | Retro sound effects and frequency stingers. |
-| **[Native UI Templates](Native-UI-Templates)** | Popups, info cards, text prompts, and choice dialogs. |
-| **[RPG & Action Boss Battles](RPG-and-Action-Boss-Battles)** | Turn-based RPG templates and real-time rhythm action boss fights. |
-| **[Error Handling & Diagnostics](Error-Handling-and-Diagnostics)** | Understanding compiler messages and the fuzzy "did you mean" engine. |
-| **[License & Bundling Terms](License-and-Bundling-Terms)** | Proprietary freeware terms and guidelines for bundling `awss1.exe` in your apps. |
+| [Installation & Setup](Installation-and-Setup) | How to install via Winget, standalone setup, and configure VS Code. |
+| [Core Syntax & Console](Core-Syntax-and-Console) | Comments, white/red/yellow/green logging, delays, and process exits. |
+| [Variables, Math & RNG](Variables-Math-and-RNG) | PEMDAS math, parenthetical formulas, variable mutation, and dice rolls. |
+| [Control Flow & Loops](Control-Flow-and-Loops) | `statement(start)` blocks, conditionals, and `repeat` loops. |
+| [Process & System Controls](Process-and-System-Controls) | Process checking, termination, silent background jobs, and CMD windows. |
+| [8-Bit Audio Engine](Audio-Engine) | Retro sound effects and frequency stingers. |
+| [Native UI Templates](Native-UI-Templates) | Popups, info cards, text prompts, and choice dialogs. |
+| [RPG & Action Boss Battles](RPG-and-Action-Boss-Battles) | Turn-based RPG templates and real-time rhythm action boss fights. |
+| [Error Handling & Diagnostics](Error-Handling-and-Diagnostics) | Understanding compiler messages and the fuzzy "did you mean" engine. |
+| [License & Bundling Terms](License-and-Bundling-Terms) | Proprietary freeware terms and guidelines for bundling `awss1.exe` in your apps. |
