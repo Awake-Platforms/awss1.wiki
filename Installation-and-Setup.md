@@ -40,7 +40,7 @@ If you compiled `awss1.exe` from source:
 
 ---
 
-## Visual Studio Code / Cursor Setup
+## Visual Studio Code / Cursor Support Kit Setup
 
 To get full syntax highlighting, autocomplete, and line prediction:
 
