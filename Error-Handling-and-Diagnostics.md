@@ -59,7 +59,7 @@ The validator also inspects lines inside window templates:
 ### Example Script:
 ```text
 show window template "rpg-battle":
-   playr_hp = 100
+   player_hp = 100
 finish window;
 ```
 
