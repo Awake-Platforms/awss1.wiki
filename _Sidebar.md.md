@@ -27,4 +27,4 @@
 
 #### 🛠️ Diagnostics & Terms
 * [🛡️ Error Handling & Diagnostics](Error-Handling-and-Diagnostics)
-* [📜 License & Bundling Terms](License-and-Bundling-Terms)
+* [📜 License & Bundling Terms](https://github.com/Awake-Platforms/awss1/blob/main/LICENSE.md)
