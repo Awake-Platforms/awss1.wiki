@@ -28,4 +28,4 @@
 | [Native UI Templates](Native-UI-Templates) | Popups, info cards, text prompts, and choice dialogs. |
 | [RPG & Action Boss Battles](RPG-and-Action-Boss-Battles) | Turn-based RPG templates and real-time rhythm action boss fights. |
 | [Error Handling & Diagnostics](Error-Handling-and-Diagnostics) | Understanding compiler messages and the fuzzy "did you mean" engine. |
-| [License & Bundling Terms](License-and-Bundling-Terms) | Proprietary freeware terms and guidelines for bundling `awss1.exe` in your apps. |
+| [License & Bundling Terms](https://github.com/Awake-Platforms/awss1/blob/main/LICENSE.md) | Proprietary freeware terms and guidelines for bundling `awss1.exe` in your apps. |
